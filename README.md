@@ -326,7 +326,11 @@ Age estimate (95% CI):
 
 ## Citation & References
 
-If you use `dash.py` in your research, please cite the underlying theoretical and estimation methodology:
+If you use `dash.py` in your research, please cite the preprint:
+Abou Tayoun, Ahmad, et al. "A leading genetic cause of short stature in an Arab population." (2026).
+https://www.researchsquare.com/article/rs-11608311/v1
+
+Also please cite the underlying theoretical and estimation methodology:
 
 - **Gandolfo LC, Bahlo M, Speed TP.** (2014). *Dating common ancestors of autosomal recessive disease mutations.* **Genetics**, 197(4):1315–1327. doi:[10.1534/genetics.114.164616](https://doi.org/10.1534/genetics.114.164616)
 
