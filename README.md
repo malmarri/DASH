@@ -327,7 +327,8 @@ Age estimate (95% CI):
 ## Citation & References
 
 If you use `dash.py` in your research, please cite the preprint:
-Abou Tayoun, Ahmad, et al. "A leading genetic cause of short stature in an Arab population." (2026).
+
+**Abou Tayoun, Ahmad, et al.** "_A leading genetic cause of short stature in an Arab population." ([2026](https://www.researchsquare.com/article/rs-11608311/v1)).
 https://www.researchsquare.com/article/rs-11608311/v1
 
 Also please cite the underlying theoretical and estimation methodology:
